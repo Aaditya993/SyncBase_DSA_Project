@@ -61,10 +61,17 @@ Timestamp: 1000010 | ID: 101 | Payload: "Deposit $5000 AccountC"
 [>>] UndoStack: rolled back NEW insert id=104
 
 ## 2.10 Screenshots
-*(Include 3-4 screenshots of your terminal output here once uploaded to GitHub)*
-* Screenshot 1: Network graph and Dijkstra route calculation.
-* Screenshot 2: Out-of-order timestamps being corrected.
-* Screenshot 3: Successful transaction rollback.
+<img width="1086" height="629" alt="Screenshot 2026-06-15 at 3 48 00 PM" src="https://github.com/user-attachments/assets/bb101c95-e26b-4d69-8f99-3e63371ac7cb" />
+
+<img width="833" height="685" alt="Screenshot 2026-06-15 at 3 48 12 PM" src="https://github.com/user-attachments/assets/aaf47212-5406-4feb-883e-bd14d050bd85" />
+
+<img width="918" height="672" alt="Screenshot 2026-06-15 at 3 48 20 PM" src="https://github.com/user-attachments/assets/360f114e-fa85-4113-80cc-a21ea4503510" />
+
+<img width="986" height="663" alt="Screenshot 2026-06-15 at 3 48 32 PM" src="https://github.com/user-attachments/assets/f96daa98-b58a-4efd-90b4-a28ecd2c3fcd" />
+
+
+
+
 
 ## 2.11 Results and Observations
 The custom B-Tree implementation successfully stored data without massive memory overhead. The integration of a targeted delta-log via a LIFO Stack proved highly resilient, instantly reverting the failed block (ID 104) without cloning or resetting the entire database state.
